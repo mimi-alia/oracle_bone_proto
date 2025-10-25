@@ -369,6 +369,7 @@
 "Assets/Scripts/CursorToggle.cs"
 "Assets/Scripts/DrawOnPlane.cs"
 "Assets/Scripts/HeldItemController.cs"
+"Assets/Scripts/OpenDrawingOnClick.cs"
 "Assets/Scripts/PlayerController.cs"
 "Assets/TutorialInfo/Scripts/Readme.cs"
 -langversion:9.0
