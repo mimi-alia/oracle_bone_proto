@@ -1,5 +1,5 @@
 sceneSetups:
-- path: Assets/_Scenes/Campfire.unity
+- path: Assets/_Scenes/Inside.unity
   isLoaded: 1
   isActive: 1
   isSubScene: 0

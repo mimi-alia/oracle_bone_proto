@@ -1122,6 +1122,16 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 354586375}
     m_Modifications:
+    - target: {fileID: 677542041960680100, guid: 0a61dc6643315c74299da1a6013b61d1,
+        type: 3}
+      propertyPath: m_Parameters.shadowBias
+      value: 0.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 677542041960680100, guid: 0a61dc6643315c74299da1a6013b61d1,
+        type: 3}
+      propertyPath: m_Parameters.textureMode
+      value: 4
+      objectReference: {fileID: 0}
     - target: {fileID: 5374755648444983303, guid: 0a61dc6643315c74299da1a6013b61d1,
         type: 3}
       propertyPath: m_LocalPosition.x
